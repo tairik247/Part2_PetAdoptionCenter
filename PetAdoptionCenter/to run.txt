@@ -1,0 +1,7 @@
+javac -d bin src\*.java → compile app
+
+java -cp bin Main → run app
+
+javac -d bin -cp "bin;lib\junit-platform-console-standalone-1.11.0.jar" test\*.java → compile tests
+
+java -jar lib\junit-platform-console-standalone-1.11.0.jar -cp bin --scan-class-path → run tests
